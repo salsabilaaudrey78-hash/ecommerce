@@ -1,0 +1,4 @@
+Kumpulin didashboard,bisa return ke banyak halaman, ada admin user +payment gateaway, menambah keranjang barang dengan harga,logika juga kalau item sama auto nambah jumlah nomor item sama harga, avascript pakai di frontand
+buat langkah perlangkah biar gampang di pahami
+buat sederhana mungkin
+buat toko sepatu
